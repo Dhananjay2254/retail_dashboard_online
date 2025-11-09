@@ -20,7 +20,7 @@ ratings = pd.DataFrame({
 })
 
 # --- Dash App ---
-app = dash.Dash(_name_)
+app = dash.Dash(__name__)
 server = app.server  # Gunicorn uses this
 
 app.layout = html.Div([
@@ -41,5 +41,6 @@ app.layout = html.Div([
     )
 ])
 
-if _name_ == "_main_":
+if __name__ == "__main__":
     app.run(debug=False)
+
